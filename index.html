@@ -84,10 +84,10 @@
           <div class="about-layout">
             <div class="about-copy">
               <p class="lead">
-                M.S. student in <strong>Software Engineering</strong> at Penn State, after an early B.S. in Computer Science with a mathematics minor (GPA 3.7). I build backend services, cloud infrastructure, and the apps on top of them.
+                M.S. student in <strong>Software Engineering</strong> at Penn State, after an early B.S. in Computer Science (GPA 3.7). I build backend services, cloud infrastructure, and the apps on top of them.
               </p>
               <p>
-                At <strong>InterDigital</strong> I automate Salesforce account workflows and maintain a sync-error dashboard the team uses during a major go-live. Before that I shipped FastAPI and React features at <strong>ZobeLab</strong>. This fall I built <strong>RubberDuck</strong>, an AI code reviewer, and turned that work into research on how to tell when AI-generated code can be trusted.
+                At <strong>InterDigital</strong> I helped launch a new Salesforce IP management system, migrating legacy records with SQL batch jobs and building a sync-error dashboard the team uses to fix failed records. Before that I shipped FastAPI and React features at <strong>ZobeLab</strong>. This fall I built <strong>RubberDuck</strong>, an AI code reviewer, and turned that work into research on how to tell when AI-generated code can be trusted.
               </p>
               <div class="about-personal">
                 <h3 class="about-personal-title" id="about-personal-heading">A bit about me</h3>
@@ -115,7 +115,7 @@
               <h3 class="about-card-title mono">Education</h3>
               <p class="about-card-strong">Pennsylvania State University</p>
               <p>M.S. in Software Engineering (Aug 2026 – May 2028, expected)</p>
-              <p>B.S. Computer Science · Minor Mathematics (Aug 2023 – Aug 2026, early grad)</p>
+              <p>B.S. Computer Science (Aug 2023 – Aug 2026, early grad)</p>
               <p class="about-card-meta">GPA 3.7/4.0 · Dean’s List · U.S. Citizen</p>
               <p class="about-card-meta">Leadership: NSBE · Peer Programming Mentor · Computer Science TA</p>
               <p class="about-card-meta">Achievements: PSU Hackathon Finalist (2x) · Student Expo Winner</p>
@@ -141,9 +141,9 @@
                   <span class="timeline-where">Conshohocken, PA</span>
                 </div>
                 <ul class="timeline-bullets">
-                  <li>Automated account workflows and data models on Salesforce, supporting a major go-live.</li>
-                  <li>Integrated Salesforce with internal systems using Apex jobs and SOQL queries, replacing manual data entry.</li>
-                  <li>Built a sync-error dashboard in JavaScript with Lightning Web Components, so the team can fix records in one place.</li>
+                  <li>Supported the go-live of a new Salesforce IP management system used by 5+ internal teams and outside patent filers, modifying data schemas, building pages, and updating system logic.</li>
+                  <li>Migrated legacy records to Salesforce via scheduled SQL batch jobs, validating each batch for lost or duplicate data.</li>
+                  <li>Built a sync-error monitoring dashboard in JavaScript, letting the team find and fix failed records in one place.</li>
                 </ul>
               </div>
             </li>
@@ -268,26 +268,7 @@
 
           <div class="projects-subsection">
             <h3 class="projects-subtitle">Additional projects</h3>
-            <div class="project-grid">
-              <article class="project-card">
-                <header class="project-card-head">
-                  <h3 class="project-name">VaultWatch</h3>
-                  <span class="project-dates mono">Apr 2026 - Present</span>
-                </header>
-                <p class="project-role">solo</p>
-                <p class="project-stack mono">Solidity · Hardhat · Ethers.js · TypeScript · PostgreSQL · AWS SNS · Lambda</p>
-                <p class="project-desc">On-chain vault monitoring with anomaly detection and real-time alerting via Pulse’s AWS pipeline.</p>
-                <ul class="project-highlights">
-                  <li>Engineered a Solidity vault contract with withdrawal limits and time-locks, deployed and verified on Sepolia testnet</li>
-                  <li>Built a TypeScript/Ethers.js indexer streaming on-chain deposit and withdrawal events into PostgreSQL for real-time analysis</li>
-                  <li>Designed velocity and large-transfer heuristics to flag anomalous withdrawals before funds could leave the vault</li>
-                  <li>Extended Pulse’s AWS SNS/Lambda alerting pipeline to notify on flagged on-chain activity in near real-time</li>
-                </ul>
-                <footer class="project-links">
-                  <a href="https://github.com/Nvafeomo/VaultWatch" target="_blank" rel="noopener noreferrer">Code</a>
-                </footer>
-              </article>
-
+            <div class="project-grid project-grid--two">
               <article class="project-card">
                 <header class="project-card-head">
                   <h3 class="project-name">Campus Spaces</h3>
@@ -351,25 +332,6 @@
                 </ul>
                 <footer class="project-links">
                   <a href="https://github.com/Nvafeomo/HealthFlow" target="_blank" rel="noopener noreferrer">Code</a>
-                </footer>
-              </article>
-
-              <article class="project-card">
-                <header class="project-card-head">
-                  <h3 class="project-name">Cell Lattice Telemetry Lab</h3>
-                  <span class="project-dates mono">May 2026</span>
-                </header>
-                <p class="project-role">solo</p>
-                <p class="project-stack mono">Vite · React · TypeScript · Tailwind CSS v4</p>
-                <p class="project-desc">Browser-only console for a simulated 14s battery pack: live multi-series traces, clickable cell heat map, thermal and imbalance readouts, and a rolling bus-style event log. No backend; static hosting only.</p>
-                <ul class="project-highlights">
-                  <li>Real-time-style SVG chart &amp; responsive dashboard</li>
-                  <li>Interactive lattice + dense &quot;next to hardware&quot; UI</li>
-                </ul>
-                <footer class="project-links">
-                  <!-- <a href="https://github.com/Nvafeomo/Cell-Lattice-Telemetry-Lab" target="_blank" rel="noopener noreferrer">Source</a> -->
-                  <!-- <a href="https://github.com/Nvafeomo/Cell-Lattice-Telemetry-Lab/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a> -->
-                  <a href="https://cell-lattice-telemetry-lab.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
                 </footer>
               </article>
 
@@ -453,10 +415,6 @@
             <a class="contact-chip" href="mailto:nvafeomo05@gmail.com">
               <span class="mono label">Email</span>
               <span>nvafeomo05@gmail.com</span>
-            </a>
-            <a class="contact-chip" href="tel:+12674618268">
-              <span class="mono label">Phone</span>
-              <span>(267) 461-8268</span>
             </a>
             <a class="contact-chip" href="https://www.linkedin.com/in/nvafeomo-konneh-a6a1a9367/" target="_blank" rel="noopener noreferrer">
               <span class="mono label">LinkedIn</span>
