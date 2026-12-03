@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Nvafeomo K. Konneh, Penn State M.S. in Software Engineering and software engineering intern at InterDigital. Projects include Pulse, Njeli, and RimRun." />
+  <meta name="description" content="Nvafeomo K. Konneh, software engineer and Penn State M.S. Software Engineering student. Backend systems, cloud infrastructure, and AI-assisted development." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nvafeomo K. Konneh - Portfolio" />
+  <meta property="og:description" content="Software engineer and Penn State M.S. Software Engineering student. Backend systems, cloud infrastructure, and AI-assisted development." />
+  <meta property="og:url" content="https://portfolio-website-woad-zeta-36.vercel.app/" />
+  <meta property="og:image" content="https://portfolio-website-woad-zeta-36.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="627" />
+  <meta name="twitter:card" content="summary_large_image" />
   <title>Nvafeomo K. Konneh - Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,12 +45,12 @@
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-grid">
-          <p class="hero-kicker mono fade-in">Penn State · M.S. Software Engineering · InterDigital</p>
+          <p class="hero-kicker mono fade-in">Penn State · M.S. Software Engineering · Backend &amp; Cloud</p>
           <h1 id="hero-title" class="hero-title fade-in delay-1">
             <span class="hero-name">Nvafeomo K. Konneh</span>
           </h1>
           <p class="hero-lede fade-in delay-2">
-            Software engineering intern at <strong>InterDigital</strong> and M.S. student at Penn State. I build full-stack systems, from <strong>Salesforce</strong> workflows and <strong>Spring Boot</strong> services to <strong>React</strong> and <strong>React Native</strong> apps.
+            Software engineer and M.S. student at Penn State. I build <strong>backend systems</strong> and the <strong>cloud infrastructure</strong> behind them. I use AI to write code every day, but I don't trust anything I can't explain.
           </p>
           <div class="hero-actions fade-in delay-3">
             <a class="btn btn-primary" href="#projects">View work</a>
@@ -76,10 +84,10 @@
           <div class="about-layout">
             <div class="about-copy">
               <p class="lead">
-                M.S. student in <strong>Software Engineering</strong> at Penn State, after an early B.S. in Computer Science with a mathematics minor (GPA 3.7). I ship features across web, mobile, and enterprise platforms.
+                M.S. student in <strong>Software Engineering</strong> at Penn State, after an early B.S. in Computer Science with a mathematics minor (GPA 3.7). I build backend services, cloud infrastructure, and the apps on top of them.
               </p>
               <p>
-                At <strong>InterDigital</strong> I automate Salesforce account workflows and maintain a sync-error dashboard the team uses during a major go-live. Before that I shipped FastAPI and React features at <strong>ZobeLab</strong>, and an LLM document-classification pipeline at <strong>Outamation</strong>.
+                At <strong>InterDigital</strong> I automate Salesforce account workflows and maintain a sync-error dashboard the team uses during a major go-live. Before that I shipped FastAPI and React features at <strong>ZobeLab</strong>. This fall I built <strong>RubberDuck</strong>, an AI code reviewer, and turned that work into research on how to tell when AI-generated code can be trusted.
               </p>
               <div class="about-personal">
                 <h3 class="about-personal-title" id="about-personal-heading">A bit about me</h3>
@@ -155,6 +163,7 @@
                 </ul>
               </div>
             </li>
+            <!-- Outamation hidden to match the current resume.
             <li class="timeline-item">
               <div class="timeline-marker" aria-hidden="true"></div>
               <div class="timeline-body">
@@ -169,7 +178,7 @@
                   <li>Developed a REST API with rate limiting to handle document uploads for the classification pipeline.</li>
                 </ul>
               </div>
-            </li>
+            </li> -->
           </ol>
         </div>
       </section>
@@ -183,7 +192,7 @@
 
           <div class="projects-subsection">
             <h3 class="projects-subtitle">Resume projects</h3>
-            <div class="project-grid">
+            <div class="project-grid project-grid--two">
               <article class="project-card">
                 <header class="project-card-head">
                   <h3 class="project-name">Pulse</h3>
@@ -234,6 +243,23 @@
                 <footer class="project-links">
                   <a href="https://nvafeomo.github.io/RimRun/Demo/Screenshots/demo.html" target="_blank" rel="noopener noreferrer">Demo</a>
                   <a href="https://apps.apple.com/us/app/rimrun/id6775095534" target="_blank" rel="noopener noreferrer">App Store</a>
+                </footer>
+              </article>
+
+              <article class="project-card">
+                <header class="project-card-head">
+                  <h3 class="project-name">RubberDuck</h3>
+                  <span class="project-dates mono">Sep 2026 - Present</span>
+                </header>
+                <p class="project-role">solo</p>
+                <p class="project-stack mono">Python · LLM APIs · Git Hooks · Mutation Testing</p>
+                <p class="project-desc">AI code reviewer that runs on every commit and flags logic bugs that compilers miss, like using the wrong variable, key, or loop.</p>
+                <ul class="project-highlights">
+                  <li>Used mutation testing on a real Python repo to measure missed bugs and false alarms with and without developer intent</li>
+                  <li>Extended it to check whether AI agent skills actually do what they claim, leading to a research paper submission</li>
+                </ul>
+                <footer class="project-links">
+                  <a href="https://github.com/Nvafeomo/Rubber-Duck" target="_blank" rel="noopener noreferrer">Code</a>
                 </footer>
               </article>
 
@@ -404,11 +430,11 @@
             </div>
             <div class="skill-blob">
               <h3 class="mono">Cloud &amp; databases</h3>
-              <p>AWS (SQS, SNS, Lambda, ECS), PostgreSQL, Redis, Neo4j</p>
+              <p>AWS (EC2, S3, ECS, SNS, SQS, Lambda), PostgreSQL, Redis, Neo4j</p>
             </div>
             <div class="skill-blob">
-              <h3 class="mono">DevOps &amp; tools</h3>
-              <p>Linux, Windows, Docker, Git, GitHub Actions, Terraform, Pytest, Jest, Agile/Scrum</p>
+              <h3 class="mono">AI, DevOps &amp; tools</h3>
+              <p>Cursor, Claude Code, Docker, Git, GitHub Actions, Terraform, Linux, Pytest, JUnit, Jest, Agile/Scrum</p>
             </div>
           </div>
         </div>
